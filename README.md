@@ -1,4 +1,4 @@
-# BharatCart – E-Commerce Data Analytics
+BharatCart – E-Commerce Data Analytics
 
 **An End-to-End Data Analytics Project using MySQL, SQL, Python, Pandas and Power BI**
 
@@ -152,13 +152,21 @@ This project demonstrates how data analytics can support e-commerce business ope
 ## Dashboard Preview
 
 ### 1. Executive Dashboard
-!"D:\BharatCart_Data_Analytics\BharatCart_Data_Analytics\PowerBI\Dashboard_Screenshots\Screenshot 2026-12-02 211014.png"
+<img width="1328" height="742" alt="Screenshot 2026-12-02 211014" src="https://github.com/user-attachments/assets/5b8d62bb-90a1-4a5e-a41e-df3c8f2664a8" />
 
-### 2. Sales Analysis
-![Sales Analysis](PowerBI/Dashboard_Screenshots/sales-analysis.png)
 
-### 3. Delivery Analysis
-![Delivery Analysis](PowerBI/Dashboard_Screenshots/delivery-analysis.png)
+### 2. Revenue Analysis
+<img width="420" height="255" alt="Screenshot 2026-12-02 211216" src="https://github.com/user-attachments/assets/b89324d1-1d8a-4da5-a30b-25880bfd2d9c" />
+
+
+### 3. Product Analysis
+<img width="422" height="255" alt="Screenshot 2026-12-02 211231" src="https://github.com/user-attachments/assets/a1c087be-d3a7-4958-96fc-471f8fd8b49a" />
+
+
+### 4. Total Analysis
+<img width="1292" height="67" alt="Screenshot 2026-12-02 211243" src="https://github.com/user-attachments/assets/ce9eeaaf-c556-48a3-bd30-443aa782d528" />
+
+
 
 
 ## Author
