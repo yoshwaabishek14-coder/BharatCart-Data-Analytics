@@ -1,0 +1,11 @@
+pandas
+numpy
+matplotlib
+seaborn
+sqlalchemy
+pymysql
+mysql-connector-python
+jupyter
+nbformat
+nbconvert
+ipykernel

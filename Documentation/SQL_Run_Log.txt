@@ -1,0 +1,16 @@
+SQL execution log (MariaDB 10.11 test instance loaded from Data/processed CSVs; 00_Add_Indexes.sql applied beforehand)
+
+01_Data_Validation.sql           statements= 18 passed= 18 seconds=6.6
+02_Basic_Analysis.sql            statements=  4 passed=  4 seconds=1.1
+03_Sales_Analysis.sql            statements= 12 passed= 12 seconds=9.2
+04_Customer_Analysis.sql         statements= 12 passed= 12 seconds=24.1
+05_Product_Analysis.sql          statements=  6 passed=  6 seconds=4.0
+06_Delivery_Analysis.sql         statements=  9 passed=  9 seconds=3.3
+07_Payment_Analysis.sql          statements=  4 passed=  4 seconds=0.9
+08_Return_Analysis.sql           statements=  7 passed=  7 seconds=10.3
+09_Review_Analysis.sql           statements=  6 passed=  6 seconds=1.4
+10_Marketing_Analysis.sql        statements=  8 passed=  8 seconds=2.3
+11_Advanced_Analysis.sql         statements=  9 passed=  9 seconds=17.3
+12_Create_Views.sql              statements= 11 passed= 11 seconds=4.7
+
+TOTAL statements passed: 106

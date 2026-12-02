@@ -1,0 +1,17 @@
+{
+  "total_revenue_inr": 1984905302.15,
+  "delivered_orders": 80679,
+  "aov_inr": 24602.5,
+  "total_orders_all_statuses": 100000,
+  "total_customers": 25000,
+  "buying_customers": 21849,
+  "repeat_customer_pct": 78.25,
+  "avg_revenue_per_buying_customer": 90846.51,
+  "avg_rating": 3.692,
+  "late_delivery_pct": 42.87,
+  "on_time_pct": 57.13,
+  "avg_delivery_days": 4.1,
+  "order_return_rate_pct": 10.43,
+  "units_sold": 472749,
+  "profit_margin_pct": 7.99
+}
